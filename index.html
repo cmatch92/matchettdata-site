@@ -22,8 +22,9 @@
   <meta property="og:image:alt" content="Matchett Data Solutions: data cleanup, automation, and lead lists">
   <meta name="twitter:image" content="https://matchettdata.com/og-image.png">
 
-  <!-- Tiny inline favicon so browsers do not request a missing file -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070A0C'/%3E%3Crect x='9' y='9' width='14' height='14' rx='3' fill='%233DDC97'/%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <!-- Google Fonts: Sora for text, IBM Plex Mono for small labels -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,14 +156,17 @@
           <li class="card reveal">
             <span class="step-num" aria-hidden="true">1</span>
             <h3>Tell me the problem</h3>
+            <p>Tell me what's slowing you down, and share any details that help explain it.</p>
           </li>
           <li class="card reveal">
             <span class="step-num" aria-hidden="true">2</span>
             <h3>I get to work remotely</h3>
+            <p>I'll confirm the scope and quote before work starts, then handle the work remotely.</p>
           </li>
           <li class="card reveal">
             <span class="step-num" aria-hidden="true">3</span>
             <h3>You get a clean result and a simple recap</h3>
+            <p>You'll receive clean files or fixed tech, plus a quick walkthrough of what changed.</p>
           </li>
         </ol>
       </div>
@@ -255,7 +259,39 @@
       </div>
     </section>
 
-    <!-- 8. CONTACT -->
+    <!-- 8. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="card faq-item">
+            <summary>How does pricing work?</summary>
+            <p>Every project starts with a clear, upfront flat-rate quote based on the size of the job before any work begins, with no surprise hourly charges.</p>
+          </details>
+          <details class="card faq-item">
+            <summary>How fast is turnaround?</summary>
+            <p>Small spreadsheet cleanups and everyday tech fixes are often wrapped up within 1 to 3 business days. Larger automation projects come with a clear timeline upfront.</p>
+          </details>
+          <details class="card faq-item">
+            <summary>What do you need from me to get started?</summary>
+            <p>Just send a short message describing what is slowing you down, along with a sample file if it is a spreadsheet job. We can sort out the details over email or a quick phone call.</p>
+          </details>
+          <details class="card faq-item">
+            <summary>How do you handle my business data?</summary>
+            <p>Your files stay strictly confidential, are used only to complete your project, and are never shared or sold. Files can be deleted after delivery upon request.</p>
+          </details>
+          <details class="card faq-item">
+            <summary>Where are you based, and do you work remotely?</summary>
+            <p>Matchett Data Solutions is based in Richmond, Texas, serving Fort Bend County and beyond. All work is handled remotely so you can get help quickly without waiting for an on-site visit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT -->
     <section class="section section-alt" id="contact" aria-labelledby="contact-title">
       <div class="container contact">
         <div class="contact-info reveal">
@@ -265,19 +301,17 @@
           <ul class="contact-list" role="list">
             <li>
               <span class="mono-label">Phone</span>
-              <a href="tel:8324510492">832-451-0492</a>
+              <a href="tel:+18324510492">832-451-0492</a>
             </li>
             <li>
               <span class="mono-label">Email</span>
               <a href="mailto:c.match832@matchettdata.com">c.match832@matchettdata.com</a>
             </li>
-            <li>
-              <a href="https://x.com/DrippyThumbz" target="_blank" rel="noopener noreferrer">Follow me on X: @DrippyThumbz</a>
-            </li>
           </ul>
         </div>
 
         <form class="card contact-form reveal" action="https://formspree.io/f/moedqlvp" method="POST">
+          <p class="form-note">I reply within one business day.</p>
           <div class="field">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required>
@@ -292,19 +326,21 @@
           </div>
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note">Your info is only used to reply to your message. Read the <a href="privacy.html">Privacy Policy</a>.</p>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <!-- 9. FOOTER -->
+  <!-- 10. FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; 2026 Matchett Data Solutions</p>
       <p class="footer-links">
-        <a href="tel:8324510492">832-451-0492</a>
+        <a href="tel:+18324510492">832-451-0492</a>
         <a href="mailto:c.match832@matchettdata.com">c.match832@matchettdata.com</a>
+        <a href="privacy.html">Privacy</a>
         <a href="https://x.com/DrippyThumbz" target="_blank" rel="noopener noreferrer" aria-label="Matchett Data Solutions on X"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3l16 18M20 3L4 21" stroke="currentColor" stroke-width="2.5"/></svg></a>
       </p>
       <p>Custom-built by Christopher Matchett</p>

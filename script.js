@@ -56,7 +56,7 @@ document.addEventListener('click', (event) => {
 
 // If the window grows to desktop size, reset the menu to its closed state.
 // (On desktop the CSS always shows the links, so the open state no longer matters.)
-window.matchMedia('(min-width: 1120px)').addEventListener('change', (event) => {
+window.matchMedia('(min-width: 960px)').addEventListener('change', (event) => {
   if (event.matches) {
     setMenuOpen(false);
   }
